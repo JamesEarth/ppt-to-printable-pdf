@@ -1,0 +1,12 @@
+# GUI dependencies - choose one of the following sets
+# For CustomTkinter interface (default):
+customtkinter
+# drag/drop support for Tkinter variant
+tkinterdnd2
+
+# For PyQt6 interface only, you just need PyQt6 (the other two are harmless if installed):
+PyQt6>=6.0
+
+# Core libraries used by both versions:
+Pillow
+reportlab
